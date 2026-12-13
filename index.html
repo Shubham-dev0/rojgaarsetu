@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RojgaarSetu – Connecting Farmers, Workers, Land and Markets</title>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" data-a="go" data-id="home">🌾 Rojgaar<b>Setu</b></a>
+  <button id="burger" aria-label="Menu">☰</button>
+  <nav id="menu">
+    <a data-a="go" data-id="home" data-i18n="nHome">Home</a>
+    <a data-a="go" data-id="svc" data-i18n="nSvc">Services</a>
+    <a data-a="go" data-id="home#how" data-i18n="nHow">How It Works</a>
+    <a data-a="go" data-id="home#about" data-i18n="nAbout">About Us</a>
+    <a data-a="go" data-id="home#contact" data-i18n="nContact">Contact</a>
+    <span id="authbox"></span>
+    <button class="ghost" id="bell" data-a="notes" aria-label="Notifications">🔔<i id="bellN"></i></button>
+    <button class="ghost" id="lang" data-a="lang">हिंदी</button>
+  </nav>
+</header>
+
+<main>
+<section id="v-home" class="view">
+  <div class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <p class="tag">Gaya District, Bihar</p>
+        <h1 data-i18n="h1">Connecting Rural People with Opportunities.</h1>
+        <p class="lead" data-i18n="sub">Find agricultural workers, sell your crops, discover land for rent and connect directly with buyers through one simple platform.</p>
+        <div class="row">
+          <button class="btn big gold" data-a="go" data-id="svc" data-i18n="cta1">Explore Services</button>
+          <button class="btn big out" data-a="auth" data-id="reg" data-i18n="cta2">Join RojgaarSetu</button>
+        </div>
+      </div>
+      <svg viewBox="0 0 400 300" class="art" role="img" aria-label="Fields at sunrise">
+        <rect width="400" height="300" rx="24" fill="#E9F5EC"/>
+        <circle cx="290" cy="80" r="42" fill="#F4B942"/>
+        <path d="M0 170 Q100 120 200 160 T400 140 V300 H0Z" fill="#9BCFA8"/>
+        <path d="M0 210 Q120 170 220 200 T400 190 V300 H0Z" fill="#176B45"/>
+        <g stroke="#104D35" stroke-width="3" fill="none"><path d="M20 300 Q120 230 260 300"/><path d="M80 300 Q180 240 330 300"/><path d="M150 300 Q240 255 400 290"/></g>
+        <g fill="#F4B942"><circle cx="60" cy="250" r="5"/><circle cx="110" cy="262" r="5"/><circle cx="300" cy="262" r="5"/><circle cx="350" cy="275" r="5"/></g>
+        <text x="30" y="60" font-size="28">🌾</text><text x="90" y="110" font-size="22">👩‍🌾</text><text x="320" y="170" font-size="26">🚜</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <h2>What do you need today?</h2>
+    <div class="quad">
+      <button class="qc" data-a="svc" data-id="labour:workers"><span>👷</span><b>Find Workers</b><small>Hire farm labour</small></button>
+      <button class="qc" data-a="svc" data-id="crops:crops"><span>🌾</span><b>Sell Crops</b><small>Reach buyers directly</small></button>
+      <button class="qc" data-a="svc" data-id="rent:rent"><span>🏞️</span><b>Rent Agricultural Land</b><small>Find or list land on rent</small></button>
+      <button class="qc" data-a="svc" data-id="sale:sale"><span>📜</span><b>Buy Agricultural Land</b><small>Browse or list land for sale</small></button>
+    </div>
+
+    <h2>Why choose RojgaarSetu?</h2>
+    <div class="why">
+      <div>✅ Four services on one platform</div><div>🤝 Direct connections</div><div>💼 Better employment opportunities</div><div>🔍 Transparent listings</div><div>🧑‍💼 Local agent assistance</div>
+    </div>
+
+    <h2 id="how">How it works</h2>
+    <ol class="steps">
+      <li><b>Register</b>Create your account.</li><li><b>Choose a service</b>Labour, crops or land.</li><li><b>Add details</b>Fill a simple form.</li>
+      <li><b>Explore listings</b>Search and filter.</li><li><b>Contact people</b>Call or WhatsApp.</li><li><b>Agree on terms</b>Settle directly.</li>
+    </ol>
+
+    <h2>Who can use RojgaarSetu?</h2>
+    <div class="who">
+      <div><span>🧑‍🌾</span><b>Farmers</b>Hire workers, sell crops, find land.</div>
+      <div><span>👷</span><b>Workers</b>Find jobs near your village.</div>
+      <div><span>🛒</span><b>Buyers</b>Compare crops and make offers.</div>
+      <div><span>🏡</span><b>Landowners</b>List land for rent or sale.</div>
+      <div><span>🧑‍💼</span><b>Local Agents</b>Help people who need support.</div>
+    </div>
+
+    <h2 id="about">About us</h2>
+    <p class="muted box">RojgaarSetu is a startup prototype from Gaya District, Bihar, built by Shubham Kumar (Team Leader) and Sangam Sharma (Team Member). It solves rural problems through one simple platform. All listings, names and prices shown here are demo data. Payments, live GPS and AI recommendations are future possibilities, not working features.</p>
+    <h2 id="contact">Contact</h2>
+    <p class="muted box">📍 Gaya District, Bihar, India · ✉️ hello@rojgaarsetu.demo · 📞 Demo number only</p>
+  </div>
+</section>
+
+<section id="v-svc" class="view" hidden></section>
+<section id="v-dash" class="view" hidden></section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <b>🌾 RojgaarSetu</b> – Connecting Farmers, Workers, Land and Markets.
+    <p>About · Services · Contact · Gaya District, Bihar · <a href="#">Facebook</a> · <a href="#">Instagram</a> · <a href="#">WhatsApp</a></p>
+    <small>Prototype with demo data. Connecting People. Creating Opportunities.</small>
+  </div>
+</footer>
+
+<datalist id="vil"><option>Bodh Gaya</option><option>Tekari</option><option>Wazirganj</option><option>Manpur</option><option>Belaganj</option><option>Sherghati</option></datalist>
+<div id="modal" class="modal" hidden><div class="mbox"><button class="x" data-a="close" aria-label="Close">✕</button><div id="mbody"></div></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
